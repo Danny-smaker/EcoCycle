@@ -1,0 +1,204 @@
+/*Project EcoCycle by BSD , DEDI , FLJX */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #c8e6c9;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2b3a3a;
+  line-height: 1.6;
+}
+.header {
+  background-color: #1b5e20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  border-bottom: 3px solid #81c784;
+}
+.logo {
+  color: #81c784;
+  font-size: 26px;
+  font-style: italic;
+  letter-spacing: 3px;
+}
+.menu a {
+  color: #fefffa;
+  text-decoration: none;
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-left: 30px;
+  padding-bottom: 4px;
+}
+.menu a:hover {
+  color: #81c784;
+}
+.menu a.active {
+  color: #81c784;
+  border-bottom: 2px solid #81c784;
+}
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+.card {
+  background-color: #fefffa;
+  border: 1px solid #81c784;
+  outline: 8px solid #fefffa;
+  padding: 50px 40px;
+  margin-bottom: 50px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.small-caps {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: #2e7d32;
+}
+.names {
+  margin: 25px 0;
+}
+.names h1 {
+  font-size: 58px;
+  font-weight: normal;
+  font-style: italic;
+  color: #1b5e20;
+}
+.divider {
+  width: 80px;
+  height: 2px;
+  background-color: #81c784;
+  margin: 20px auto;
+}
+.message p {
+  font-size: 18px;
+  font-style: italic;
+  color: #2b3a3a;
+  margin: 15px 0;
+}
+.date-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 35px 0;
+}
+.date-item {
+  width: 150px;
+}
+.date-center {
+  border-left: 1px solid #81c784;
+  border-right: 1px solid #81c784;
+}
+.label {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 14px;
+}
+.month {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 13px;
+  color: #2e7d32;
+}
+.day {
+  font-size: 48px;
+  color: #1b5e20;
+  line-height: 1.1;
+}
+.venue {
+  margin: 25px 0;
+}
+.venue-name {
+  font-size: 22px;
+  color: #1b5e20;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.dress-code {
+  font-size: 15px;
+  color: #2b3a3a;
+  margin-bottom: 30px;
+}
+.section-title h2 {
+  font-size: 34px;
+  font-weight: normal;
+  font-style: italic;
+  color: #1b5e20;
+}
+.button-area {
+  margin-top: 25px;
+}
+.button {
+  display: inline-block;
+  background-color: #1b5e20;
+  color: #fefffa;
+  text-decoration: none;
+  padding: 14px 32px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+  border: 2px solid #81c784;
+}
+.button:hover {
+  background-color: #81c784;
+  color: #1b5e20;
+}
+.map-box {
+  border: 4px solid #81c784;
+  margin-top: 20px;
+}
+.map-box iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+  display: block;
+}
+.footer {
+  background-color: #1b5e20;
+  color: #81c784;
+  text-align: center;
+  font-style: italic;
+  padding: 25px;
+  border-top: 3px solid #81c784;
+}
+
+/* Minimal additions (images and footer link only) */
+.logo img {
+  vertical-align: middle;
+  margin-right: 10px;
+}
+.card img {
+  max-width: 100%;
+  height: auto;
+}
+.footer a {
+  color: #81c784;
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    padding: 15px;
+  }
+  .menu {
+    margin-top: 10px;
+  }
+  .menu a {
+    margin: 0 10px;
+    font-size: 13px;
+  }
+  .card {
+    padding: 35px 20px;
+  }
+  .names h1 {
+    font-size: 42px;
+  }
+  .date-item {
+    width: 100px;
+  }
+}
